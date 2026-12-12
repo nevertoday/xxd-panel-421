@@ -1,0 +1,114 @@
+{
+  "skill_description": "XXD Panel 421｜Translucent Ribbon Spiral: keeps the photograph in the upper half and rebuilds its subject below as a three-dimensional translucent ribbon spiralling and layering around a vertical axis, with high-chroma complementary beads and a clear, soft gradient drawn from the photo. A cool white high-key ground, axial symmetry, low visual weight and narrow margins leave the design quiet and light. A short scattered poem sits above the form, joined-up handwriting beneath it, and tiny bottom-edge text is paired with one English word; Chinese, when used, is in simplified characters. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-421 or asks for a translucent ribbon spiral, refracted acrylic form or scattered-poem poster from a photo.",
+  "short_description": "薄带回旋：把照片主体化作透光薄带盘旋的轻盈立体装置",
+  "zh-CN": {
+    "name": "薄带回旋",
+    "tagline": "把照片主体化作沿中轴盘旋的透光薄带装置。",
+    "look": "上半保留照片，下半把主体收成沿垂直中轴盘旋层叠的半透明薄带，物件化作高纯补色圆珠点缀其间。薄带像透光亚克力，层叠处颜色加深，再由上向下渐亮渐隐，体积由折射显现；色彩取自照片，以同类色纵向渐变统合在冷白高调底上。画面中轴对称、重心偏下，图文占据大半，四边留窄边距，余白不作装饰。天头散排一首取材于照片具体物件、动作或地点的短诗，主体脚下有一行连笔手书，底边微字旁配一个英文词。",
+    "traits": [
+      "中轴盘旋的半透明薄带",
+      "透光亚克力与折射",
+      "照片取色的柔和渐变",
+      "高调冷白底与补色圆珠",
+      "散排诗句和连笔手书"
+    ],
+    "good": [
+      "轮廓清晰的单个物件：一只水母、一杯柠檬汽水",
+      "线条或姿态明确的植物、动物与人物",
+      "色彩简洁的建筑、楼梯或雪地树木"
+    ],
+    "poor": [
+      "主体不清或元素拥挤、难以提炼成大形的照片",
+      "要求保留繁杂背景、细节或原有文字的照片",
+      "需要深色厚重质感、描边或装饰填满余白的画面"
+    ]
+  },
+  "en": {
+    "name": "Translucent Ribbon Spiral",
+    "tagline": "Rebuilds the photo’s subject as a light-transmitting ribbon spiralling around a central axis.",
+    "look": "The photograph stays above; below, its subject becomes one translucent ribbon that coils and layers around a vertical axis, dotted with high-chroma complementary beads. The ribbon resembles light-transmitting acrylic: overlaps deepen in colour, then brighten and fade from top to bottom, while refraction gives it volume. Photo-derived hues meet in a soft analogous gradient on a cool white, high-key ground. Axial symmetry and a low-set visual weight leave narrow margins and quiet open space. A short poem drawn from a concrete object, action or place in the photo floats in scattered lines at the top; joined-up handwriting sits beneath the form, with tiny bottom-edge text beside one English word.",
+    "traits": [
+      "Translucent ribbon spiral",
+      "Light-transmitting acrylic",
+      "Photo-derived soft gradient",
+      "Cool white high-key ground",
+      "Scattered poem and joined-up script"
+    ],
+    "good": [
+      "A clear single subject, such as a jellyfish or glass of citrus soda",
+      "Plants, animals or people with a distinct outline or pose",
+      "Simple buildings, staircases or solitary trees in snow"
+    ],
+    "poor": [
+      "Busy photos with no clear subject to reduce to a large form",
+      "Photos that must retain a complex background, fine detail or existing text",
+      "Requests for dark heavy materials, outlines or decoration filling the open space"
+    ]
+  },
+  "ja": {
+    "name": "透けるリボンの螺旋",
+    "tagline": "写真の主題を、光を通すリボンが軸のまわりを巡る立体に描き直します。",
+    "look": "上半分には写真を残し、下半分では主題を垂直軸のまわりに重なりながら巡る半透明のリボンにまとめ、高彩度の補色の珠を散らします。リボンは光を通すアクリルのようで、重なりは色が濃くなり、上から下へ明るくなって消えていきます。輪郭線ではなく屈折で立体感を出し、写真から取った色を同系色の縦グラデーションでまとめ、冷たい白の明るい背景に置きます。左右対称で重心を低くし、四辺に細い余白を残します。写真の具体的な物や動作、場所から取った短い詩を上部に散らして置き、主題の下に続け字を添え、最下部には小さな文字と英単語を一つ並べます。",
+    "traits": [
+      "軸を巡る半透明リボン",
+      "光を通すアクリル",
+      "写真から取った柔らかな色",
+      "冷たい白の明るい背景",
+      "散らした詩と続け字"
+    ],
+    "good": [
+      "輪郭のわかりやすい単体：クラゲ、柑橘のソーダグラス",
+      "形や姿勢が明確な植物、動物、人",
+      "雪原の木や階段、簡素な建物"
+    ],
+    "poor": [
+      "主題が曖昧で要素の多い写真",
+      "複雑な背景や細部、元の文字を残したい写真",
+      "暗く重い質感や輪郭線、余白を埋める装飾を求める場合"
+    ]
+  },
+  "ko": {
+    "name": "투명 리본 회선",
+    "tagline": "사진의 주제를 중심축을 감아 도는 빛 투과 리본 형태로 다시 그립니다.",
+    "look": "위쪽에는 사진을 남기고, 아래쪽에서는 주제를 수직 중심축 주위로 감기며 겹치는 반투명 리본으로 정리하고 선명한 보색 구슬을 흩뿌립니다. 리본은 빛이 통과하는 아크릴처럼 보이며, 겹친 곳은 색이 짙어지고 위에서 아래로 갈수록 밝아지며 사라집니다. 윤곽선 대신 굴절로 입체감을 만들고, 사진에서 가져온 색을 부드러운 유사색 세로 그라데이션으로 묶어 차가운 흰색의 밝은 바탕에 놓습니다. 축을 중심으로 균형을 잡고 무게중심을 낮게 두며 가장자리에 좁은 여백을 남깁니다. 사진 속 구체적인 사물이나 동작, 장소에서 가져온 짧은 시가 위쪽에 흩어져 놓이고, 형태 아래에는 이어 쓴 손글씨가, 맨 아래에는 작은 글자와 영어 단어 하나가 나란히 놓입니다.",
+    "traits": [
+      "중심축을 감는 반투명 리본",
+      "빛 투과 아크릴",
+      "사진에서 가져온 부드러운 색",
+      "차가운 흰색의 밝은 바탕",
+      "흩어진 시와 이어 쓴 글씨"
+    ],
+    "good": [
+      "윤곽이 뚜렷한 단일 주제: 해파리, 감귤 탄산수 잔",
+      "형태나 자세가 분명한 식물, 동물, 사람",
+      "눈밭의 나무나 계단, 단순한 건물"
+    ],
+    "poor": [
+      "주제가 흐리고 요소가 복잡한 사진",
+      "복잡한 배경과 세부 묘사, 원래 글자를 남겨야 하는 사진",
+      "어둡고 묵직한 재질감이나 윤곽선, 여백을 채우는 장식을 원하는 경우"
+    ]
+  },
+  "ar": {
+    "name": "شريط حلزوني شفاف",
+    "tagline": "يعيد تشكيل موضوع الصورة كشريط نافذ للضوء يلتف حول محور مركزي.",
+    "look": "يبقى النصف العلوي صورة فوتوغرافية، ويحوّل النصف السفلي موضوعها إلى شريط شبه شفاف يلتف ويتراكب حول محور رأسي، تتخلله خرزات متباينة الألوان عالية التشبع. يبدو الشريط كالأكريليك النافذ للضوء؛ تزداد الألوان عمقاً عند التراكب ثم تضيء وتتلاشى من الأعلى إلى الأسفل، ويمنح الانكسار الشكل حجمه. تُستمد الألوان من الصورة وتنتظم في تدرج رأسي من ألوان متقاربة فوق أرضية بيضاء باردة عالية الإضاءة. يحافظ التكوين المحوري على تناظر هادئ وثقل بصري منخفض وهوامش ضيقة وفراغ غير مزخرف. يظهر في الأعلى مقطع شعري قصير مبعثر السطور، مستمد من شيء أو فعل أو مكان محدد في الصورة؛ وتأتي تحته كتابة متصلة بخط اليد، ثم كلمات صغيرة عند الحافة السفلية بجانب كلمة إنجليزية واحدة.",
+    "traits": [
+      "شريط شبه شفاف ملتف حول محور",
+      "أكريليك نافذ للضوء",
+      "تدرج ناعم مستمد من الصورة",
+      "أرضية بيضاء باردة ومضيئة",
+      "قصيدة مبعثرة وكتابة متصلة"
+    ],
+    "good": [
+      "موضوع منفرد واضح مثل قنديل بحر أو كأس مشروب حمضي",
+      "نبات أو حيوان أو شخص ذو هيئة مميزة",
+      "مبنى بسيط أو درج أو شجرة وحيدة في الثلج"
+    ],
+    "poor": [
+      "صور مزدحمة لا يتضح فيها موضوع يمكن اختزاله إلى شكل كبير",
+      "صور يلزمها خلفية معقدة أو تفاصيل دقيقة أو نصوصها الأصلية",
+      "طلبات بخامات داكنة وثقيلة أو حدود مرسومة أو زخارف تملأ الفراغ"
+    ]
+  }
+}
